@@ -1,6 +1,12 @@
 ---
 title: "04 — The tonic pedal"
 description: "Hold one bass note while the harmony above it changes."
+artist: "The Beatles"
+song: "Tomorrow Never Knows"
+category: "Arrangement"
+techniques: ["Pedal tones","Bass movement","Tension and release"]
+difficulty: "Beginner"
+instrument: "Bass"
 sidebar:
   order: 4
 ---

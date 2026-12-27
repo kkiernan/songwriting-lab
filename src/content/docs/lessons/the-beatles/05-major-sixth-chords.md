@@ -1,6 +1,12 @@
 ---
 title: "05 — Adding the sixth"
 description: "Give a resolved chord a warm, open color with one extra note."
+artist: "The Beatles"
+song: "She Loves You"
+category: "Harmony"
+techniques: ["Chord extensions","Sixth chords"]
+difficulty: "Beginner"
+instrument: "Guitar"
 sidebar:
   order: 5
 ---

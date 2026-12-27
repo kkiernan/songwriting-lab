@@ -1,0 +1,38 @@
+---
+import { getCollection } from 'astro:content';
+
+const lessons = (await getCollection('docs', ({ id, data }) =>
+  id.startsWith('lessons/') && !data.draft && Boolean(data.artist)
+)).sort((a, b) =>
+  (a.data.artist ?? '').localeCompare(b.data.artist ?? '') ||
+  (a.data.sidebar.order ?? 0) - (b.data.sidebar.order ?? 0)
+);
+
+const groups = new Map<string, typeof lessons>();
+for (const lesson of lessons) {
+  for (const technique of new Set(lesson.data.techniques)) {
+    const group = groups.get(technique) ?? [];
+    group.push(lesson);
+    groups.set(technique, group);
+  }
+}
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const link = (id: string) => `${base}/${id.replace(/\/$/, '')}/`;
+---
+
+{[...groups].sort(([a], [b]) => a.localeCompare(b)).map(([technique, entries]) => (
+  <section>
+    <h2 id={technique.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}>{technique}</h2>
+    <ul>
+      {entries.map(lesson => (
+        <li><a href={link(lesson.id)}>{lesson.data.artist} — {lesson.data.title}</a>
+          {lesson.data.song && <span class="song"> · {lesson.data.song}</span>}
+        </li>
+      ))}
+    </ul>
+  </section>
+))}
+<style>
+  section + section { margin-block-start: 1.75rem; }
+  .song { color: var(--sl-color-gray-3); font-size: .9em; }
+</style>

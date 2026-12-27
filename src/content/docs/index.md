@@ -1,23 +1,24 @@
 ---
-title: The Beatles Songwriting Lab
-description: A practical music theory notebook for writing pop-punk songs.
+title: The Songwriting Lab
+description: A practical music theory notebook for songwriters, organized by artist and technique.
 ---
 
-Learn a songwriting technique each week, understand why it works, and turn it into something of your own.
+Explore the musical ideas behind the songs you love, then use those ideas to write something of your own.
 
-This course uses the Beatles' arrangements as listening and analysis references, then applies the underlying musical ideas to original pop-punk exercises.
+## Artist collections
+
+- **The Beatles** — melodic bass, harmony, arrangement and voice leading.
+- **Black Sabbath** — heavy riffs, intervals, rhythmic weight and tension.
+- **Sum 41** — pop-punk energy, metal influence, guitar parts and sectional contrast.
+- **Oasis** — anthemic melodies, open guitar voicings and arrangement.
+
+Find each collection in the sidebar. Or [browse by technique](./techniques/) to see how different artists approach the same musical concepts.
 
 ## How to use the lab
 
-1. Choose a numbered lesson from the sidebar.
+1. Choose a lesson from the sidebar.
 2. Listen to the referenced recording using your usual music service.
-3. Play the original example on guitar or bass.
-4. Spend five to fifteen minutes applying the idea to one of your own songs.
+3. Play the newly written exercise on guitar or bass.
+4. Spend five to fifteen minutes applying the idea to a song of your own.
 
-Use **Search** to revisit a technique whenever you're writing. New lessons appear in the sidebar automatically when their Markdown files are added and the site is rebuilt.
-
-## Start writing
-
-The first lesson introduces bass movement and chord inversions. It is a demonstration of the lesson format, not a transcription of the reference song.
-
-Keep a guitar or bass nearby. The point is to make music, not memorize terminology.
+Use **Search** to find a song, artist or technique across all collections. New lessons are added to the sidebar and technique index automatically when the site rebuilds.

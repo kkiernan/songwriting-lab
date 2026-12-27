@@ -1,6 +1,12 @@
 ---
 title: "01 — Bass lines with direction"
 description: "Use chord inversions and passing notes to create a melodic bass part."
+artist: "The Beatles"
+song: "Something"
+category: "Harmony"
+techniques: ["Bass movement","Chord inversions","Voice leading"]
+difficulty: "Beginner"
+instrument: "Bass"
 sidebar:
   order: 1
 ---

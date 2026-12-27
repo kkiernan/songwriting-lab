@@ -1,6 +1,12 @@
 ---
 title: "06 — Guitar voicings in tenths"
 description: "Use a root and a widely spaced third to imply full harmony."
+artist: "The Beatles"
+song: "Blackbird"
+category: "Guitar"
+techniques: ["Intervals","Chord voicings","Voice leading"]
+difficulty: "Intermediate"
+instrument: "Guitar"
 sidebar:
   order: 6
 ---

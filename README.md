@@ -1,4 +1,4 @@
-# The Beatles Songwriting Lab
+# The Songwriting Lab
 
 An Astro + Starlight notebook for weekly songwriting lessons. Plain Markdown,
 static HTML, automatic sidebar navigation and Pagefind full-text search.
@@ -31,7 +31,7 @@ to test full-text search rather than the development server.
 Copy a weekly Markdown file into:
 
 ```text
-src/content/docs/lessons/
+src/content/docs/lessons/<artist-slug>/
 ```
 
 Use a zero-padded filename like `02-secondary-dominants.md` and frontmatter:
@@ -40,12 +40,18 @@ Use a zero-padded filename like `02-secondary-dominants.md` and frontmatter:
 ---
 title: "02 — Secondary dominants"
 description: "How to create temporary harmonic tension."
+artist: "The Beatles"
+song: "Yesterday"
+category: "Harmony"
+techniques: ["Secondary dominants", "Tension and release"]
+difficulty: "Intermediate"
+instrument: "Guitar"
 sidebar:
   order: 2
 ---
 ```
 
-Increment both the title number and sidebar order for each lesson.
+Increment the title number and sidebar order within each artist collection. The four initial folders are the-beatles, black-sabbath, sum-41 and oasis. To add another artist, add its directory and a corresponding entry to the collections array in astro.config.mjs. The Browse by technique page is automatically generated from all lesson technique tags. Reuse existing tags when appropriate.
 Starlight generates the navigation from the directory; Pagefind indexes
 new lessons at the next build. No route or sidebar edits are necessary.
 
@@ -93,12 +99,9 @@ SITE_BASE=/songwriting-lab npm run preview
 
 ## Weekly workflow
 
-1. Download the generated lesson Markdown file.
-2. Drop it in the lessons folder.
-3. Commit and push.
-4. GitHub Actions rebuilds the site and search index.
+The weekly task rotates through artists and automatically commits a new lesson to the appropriate artist folder. GitHub Actions rebuilds the website, technique index and search. For manual additions, copy a Markdown lesson to its artist directory, commit and push.
 
-The sample lesson is original teaching material. Future lessons should discuss
+The lessons are original teaching material. Future lessons should discuss
 the reference recordings without reproducing protected riffs, melodies or bass
 lines, and include newly written examples.
 

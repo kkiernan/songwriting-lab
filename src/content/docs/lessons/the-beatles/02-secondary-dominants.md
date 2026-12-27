@@ -1,6 +1,12 @@
 ---
 title: "02 — Secondary dominants"
 description: "Make an ordinary chord feel like a temporary destination."
+artist: "The Beatles"
+song: "Yesterday"
+category: "Harmony"
+techniques: ["Secondary dominants","Tension and release"]
+difficulty: "Intermediate"
+instrument: "Guitar"
 sidebar:
   order: 2
 ---

@@ -1,6 +1,12 @@
 ---
 title: "03 — The borrowed minor IV"
 description: "Change one chord tone to turn a bright progression bittersweet."
+artist: "The Beatles"
+song: "In My Life"
+category: "Harmony"
+techniques: ["Modal interchange","Borrowed chords","Chromaticism","Voice leading"]
+difficulty: "Intermediate"
+instrument: "Guitar"
 sidebar:
   order: 3
 ---
