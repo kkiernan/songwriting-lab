@@ -1,0 +1,34 @@
+/* A quiet, music-notebook palette. All navigation and search remain native Starlight. */
+:root {
+  --sl-color-accent-low: #223d36;
+  --sl-color-accent: #79c6a8;
+  --sl-color-accent-high: #d2f3e3;
+  --sl-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --sl-content-width: 48rem;
+  --sl-sidebar-width: 19rem;
+}
+:root[data-theme='light'] {
+  --sl-color-accent-low: #dcece4;
+  --sl-color-accent: #25654f;
+  --sl-color-accent-high: #173d30;
+  --sl-color-white: #202c29;
+  --sl-color-gray-6: #f0f0e9;
+  --sl-color-black: #fbfaf6;
+}
+.site-title {
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+h1 {
+  letter-spacing: -0.035em;
+  font-weight: 780;
+}
+.sl-markdown-content {
+  line-height: 1.75;
+}
+.sl-markdown-content h2 {
+  letter-spacing: -0.025em;
+}
+.sl-markdown-content blockquote {
+  border-inline-start-color: var(--sl-color-accent);
+}
