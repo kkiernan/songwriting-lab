@@ -6,6 +6,7 @@ const collections = [
   ['Black Sabbath', 'black-sabbath'],
   ['Sum 41', 'sum-41'],
   ['Oasis', 'oasis'],
+  ['The Chart Lab', 'chart-lab'],
 ];
 
 // GitHub Pages project sites live under /repository-name/.

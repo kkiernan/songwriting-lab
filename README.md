@@ -105,6 +105,16 @@ The lessons are original teaching material. Future lessons should discuss
 the reference recordings without reproducing protected riffs, melodies or bass
 lines, and include newly written examples.
 
+## Chart Lab workflow
+
+A separate scheduled task researches the weekly U.S. Billboard Hot 100, Alternative Airplay and Mainstream Rock Airplay top five. It does not change the artist rotation. Public editorial and chart sources are checked for chart name, issue date and rank; unavailable charts are marked rather than guessed or replaced with another chart.
+
+- `src/content/docs/lessons/chart-lab/weekly/YYYY-MM-DD-chart-review.md`: date-stamped weekly snapshot, change notes and links to studies; use the actual chart issue date, not the run date.
+- `src/content/docs/lessons/chart-lab/songs/<artist-slug>--<song-slug>.md`: one reusable Markdown study per distinct artist and song. Use the existing lesson frontmatter with `artist`, `song`, `category`, `techniques`, `difficulty`, and `instrument`. Do not number songs by rank.
+- Check the existing weekly files and all song/artist lesson metadata to deduplicate before writing. Re-entry or rank changes do not create duplicate lessons. When evidence is unavailable, leave a clearly marked research/listening prompt in the weekly review and retry in a later run. Never label a suggested general exercise as a verified recording detail.
+- Link weekly studies relatively (`../../songs/<artist-slug>--<song-slug>/` from a weekly review) and cite a dated chart source and independent musical evidence. Only use public, permitted factual chart information; do not scrape, bypass access controls, request paid access, or fetch/transcribe protected recordings. Practice examples must be original.
+- Use the site's existing push-to-main Pages workflow. Verify commit and workflow status; report failures rather than implying deployment succeeded.
+
 ## Project layout
 
 ```text

@@ -14,6 +14,10 @@ Explore the musical ideas behind the songs you love, then use those ideas to wri
 
 Find each collection in the sidebar. Or [browse by technique](./techniques/) to see how different artists approach the same musical concepts.
 
+## The Chart Lab
+
+[The Chart Lab](./lessons/chart-lab/00-start-here/) follows the top five tracks on the Billboard Hot 100, Alternative Airplay, and Mainstream Rock Airplay. Explore weekly chart notes and original songwriting studies from newly encountered songs.
+
 ## How to use the lab
 
 1. Choose a lesson from the sidebar.
