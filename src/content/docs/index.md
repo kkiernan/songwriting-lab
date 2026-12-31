@@ -11,6 +11,7 @@ Explore the musical ideas behind the songs you love, then use those ideas to wri
 - **Black Sabbath** — heavy riffs, intervals, rhythmic weight and tension.
 - **Sum 41** — pop-punk energy, metal influence, guitar parts and sectional contrast.
 - **Oasis** — anthemic melodies, open guitar voicings and arrangement.
+- **Fountains of Wayne** — power-pop harmony, chromatic tension and memorable choruses.
 
 Find each collection in the sidebar. Or [browse by technique](./techniques/) to see how different artists approach the same musical concepts.
 

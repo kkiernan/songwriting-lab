@@ -6,6 +6,7 @@ const collections = [
   ['Black Sabbath', 'black-sabbath'],
   ['Sum 41', 'sum-41'],
   ['Oasis', 'oasis'],
+  ['Fountains of Wayne', 'fountains-of-wayne'],
   ['The Chart Lab', 'chart-lab'],
 ];
 
